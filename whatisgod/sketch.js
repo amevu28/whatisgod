@@ -27,7 +27,7 @@ let palette = [
   "#E787C8",
   "#B68F78",
   "#C46F73",
-  "#B6C267"
+  "#acd00aff"
 ];
 
 let synth;
